@@ -1,0 +1,35 @@
+{
+  "ollama": {
+    "base_url": "http://localhost:11434",
+    "model": "qwen3:1.7b",
+    "timeout": 30
+  },
+  "voice": {
+    "enable_input": true,
+    "enable_output": true,
+    "tts_rate": 150,
+    "microphone_timeout": 10,
+    "microphone_timeout_no_speech": 3
+  },
+  "assistant": {
+    "max_iterations": 10,
+    "show_thinking": true,
+    "enable_tools": true,
+    "temperature": 0.7
+  },
+  "streamlit": {
+    "page_title": "Voice Weather Assistant",
+    "layout": "wide",
+    "theme": "light"
+  },
+  "tools": {
+    "get_weather": {
+      "enabled": true,
+      "description": "Fetch weather information for a city"
+    },
+    "run_command": {
+      "enabled": false,
+      "description": "Execute system commands (disabled by default for safety)"
+    }
+  }
+}
